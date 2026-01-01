@@ -1,0 +1,101 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* PAGE */
+body {
+  background: #f5f6fa;
+}
+
+/* HEADER */
+.top-bar {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #f0f0f0;
+  padding: 12px 30px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.logo {
+  height: 40px;
+}
+
+#taskName {
+  font-size: 22px;
+  font-weight: 600;
+  color: #0029ff;
+  padding-top: 15px;
+  margin-left: 420px;
+}
+.top-bar h2 {
+  font-size: 22px;
+}
+
+/* MAIN */
+.main-container {
+  padding: 30px;
+}
+
+/* ASSETS */
+.assets-container {
+  max-width: 700px;
+  margin: auto;
+}
+
+/* ASSET CARD */
+.asset {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+/* HEADER */
+.asset-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: #000;
+  color: #fff;
+  cursor: pointer;
+}
+
+.asset-header h4 {
+  font-size: 16px;
+}
+
+/* ARROW */
+.arrow {
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+/* DESCRIPTION */
+.asset-desc {
+  padding: 15px 20px;
+  background: #fafafa;
+}
+
+/* HIDE */
+.hidden {
+  display: none;
+}
+
+/* VIDEO */
+.asset-desc video {
+  border-radius: 8px;
+}
+
+/* TEXT */
+.asset-desc p {
+  font-size: 14px;
+  line-height: 22px;
+  color: #333;
+}
